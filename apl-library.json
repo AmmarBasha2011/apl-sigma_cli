@@ -1,9 +1,9 @@
 {
-  "name": "sigma_cli",
+  "name": "sigma",
   "package": "sigma-cli",
   "version": "1.0.0",
-  "title": "مكتبة sigma_cli للغة APL",
-  "description": "مكتبة sigma_cli للغة APL. كلمات عربية للغة APL تلف حزمة sigma.",
+  "title": "مكتبة sigma للغة APL",
+  "description": "مكتبة sigma للغة APL. كلمات عربية للغة APL تلف حزمة sigma.",
   "entry": "sigma_cli_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
